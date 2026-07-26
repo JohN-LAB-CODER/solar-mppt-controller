@@ -2,3 +2,5 @@ build/
 *.o
 *.out
 .cache/
+stm32-firmware/Debug/
+stm32-firmware/Drivers/
